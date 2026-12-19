@@ -75,3 +75,8 @@ for permission, click Yes. Effects you've never used before can't download while
 Made and tested with CapCut 9.7.1.4203 on Windows (November 2026). Earlier versions of this project were called
 "CapCut Lite". This project contains no CapCut code. CapCut is a ByteDance product; this project isn't affiliated
 with them.
+
+**Note:** I've really enjoyed working on this project so far, and I'm excited to continue developing it! However, my free time is quite limited, so please expect more regular updates going forward, although progress may be a little slower than I'd like.
+
+Love,
+Swazi :)
